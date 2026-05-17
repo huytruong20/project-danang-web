@@ -1,22 +1,21 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/ThemeProvider";
 
 const inter = Inter({
-  variable: "--font-geist-sans",
+  variable: "--font-sans",
   subsets: ["latin", "vietnamese"],
 });
 
 const playfair = Playfair_Display({
-  variable: "--font-playfair",
+  variable: "--font-heading",
   subsets: ["latin", "vietnamese"],
 });
 
 export const metadata: Metadata = {
-  title: "Đà Nẵng ��� Viên ngọc miền Trung Việt Nam",
+  title: "Discover Da Nang - Thành phố đáng sống bên sông Hàn",
   description:
-    "Trải nghiệm Đà Nẵng — nơi núi rừng gặp biển xanh, ẩm thực đa sắc và nhịp sống hiện đại hòa quyện cùng thiên nhiên kỳ vĩ.",
+    "Khám phá Đà Nẵng — thiên đường du lịch miền Trung với bãi biển tuyệt đẹp, ẩm thực đa sắc và những trải nghiệm không thể quên.",
 };
 
 export default function RootLayout({
@@ -25,14 +24,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="vi"
-      className={`${inter.variable} ${playfair.variable} h-full antialiased`}
-      suppressHydrationWarning
-    >
-      <body className="min-h-full flex flex-col">
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
+    <html lang="vi" className={`${inter.variable} ${playfair.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }

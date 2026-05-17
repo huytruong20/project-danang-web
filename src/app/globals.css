@@ -1,79 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #0a0a0a;
-  --primary: #0ea5e9;
-  --primary-dark: #0284c7;
-  --secondary: #06b6d4;
-  --accent: #22d3ee;
-  --card-bg: #f8fafc;
-  --card-border: #e2e8f0;
-  --muted: #64748b;
-  --nav-bg: rgba(255, 255, 255, 0.8);
-}
-
-[data-theme="dark"] {
-  --background: #0a0a0a;
-  --foreground: #f1f5f9;
-  --primary: #38bdf8;
-  --primary-dark: #0ea5e9;
-  --secondary: #22d3ee;
-  --accent: #67e8f9;
-  --card-bg: #1e293b;
-  --card-border: #334155;
-  --muted: #94a3b8;
-  --nav-bg: rgba(10, 10, 10, 0.8);
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
-  --color-primary-dark: var(--primary-dark);
-  --color-secondary: var(--secondary);
-  --color-accent: var(--accent);
-  --color-card-bg: var(--card-bg);
-  --color-card-border: var(--card-border);
-  --color-muted: var(--muted);
-  --color-nav-bg: var(--nav-bg);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --color-primary: #0891b2;
+  --color-accent: #f59e0b;
 }
 
-* {
+html {
   scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  background: #050a14;
+  color: #e2e8f0;
+  font-family: var(--font-sans);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-@media (max-width: 640px) {
-  html {
-    font-size: 15px;
-  }
-}
-
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--background);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--primary);
-  border-radius: 4px;
 }
 
 ::selection {
-  background: var(--primary);
+  background: #0891b2;
   color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050a14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0891b2;
+  border-radius: 3px;
 }
